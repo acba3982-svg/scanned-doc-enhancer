@@ -1,0 +1,10 @@
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+_preview*
+__pycache__/
+.venv/
+*.pyc
